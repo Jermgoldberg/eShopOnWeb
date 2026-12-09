@@ -10,8 +10,8 @@ param environmentName string
 param location string
 
 // Optional parameters to override the default azd resource naming conventions. Update the main.parameters.json file to provide values. e.g.,:
-// "resourceGroupName": {
-//      "value": "myGroupName"
+// "rg-eshoponweb-jerm": {
+//      "value": "rg-eshoponweb-jerm"
 // }
 param resourceGroupName string = ''
 param webServiceName string = ''
